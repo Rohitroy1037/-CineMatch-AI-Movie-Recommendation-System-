@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+config.json
+secrets.json
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Data files (for ML/DS projects)
+data/
+*.csv
+*.zip
+*.h5
